@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بسبوستي ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="reading-bar" id="readingBar" aria-hidden="true"></div>
+<audio id="song" src="song.mp3" loop preload="auto"></audio>
+
+<div id="lock">
+  <div class="lock-box" id="lockBox">
+    <div class="big-heart">❤️</div>
+    <h1>عندي ليكي مفاجأة</h1>
+    <p>بس الأول اكتبي كلمة السر 💗</p>
+    <input id="pass" type="password" inputmode="numeric" placeholder="••••••••" autocomplete="off" aria-label="كلمة السر">
+    <button id="enter">افتحي ❤️</button>
+    <div id="lockMsg" role="status"></div>
+  </div>
+</div>
+
+<div id="welcome" hidden>
+  <div class="lock-box">
+    <div class="big-heart">💗</div>
+    <h1>الي بسبوستي ❤️</h1>
+    <p>عملتلك حاجة صغيرة من قلبي، أتمنى تعجبك 🌷</p>
+    <button id="startBtn">يلا نبدأ ❤️</button>
+  </div>
+</div>
+
+<main id="site" hidden>
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <header class="hero">
+    <p class="welcome">حاجة بسيطة ليكي</p>
+    <h1 class="title">إلى بسبوستي ❤️</h1>
+    <p class="sub" id="typed">يمكن الكلام ميوصفش كل اللي جوايا، بس حبيت أعملك حاجة تفضل ذكرى حلوة بينا.</p>
+    <a href="#s1" class="scroll-hint">ابدئي الحكاية ↓</a>
+  </header>
+
+  <section id="s1" class="reveal">
+    <h2>بداية الحكاية</h2>
+    <p class="text">
+      في تفاصيل صغيرة بتعدّي عادي، بس معاكي بتتحول لذكريات تفضل محفورة في القلب مهما مر الوقت. دخلتي حياتي من غير ترتيب، مين كان يصدق إن كل ده يبدأ من مجرد كلام عادي؟ شوية بشوية، بقيتي أحلى مفاجأة في أيامي، وأنا بشكر ربنا إنه حطك في طريقي، ويديمك نعمة وراحة لقلبي
+    </p>
+  </section>
+
+  <section id="s2" class="reveal">
+    <h2>تفاصيل بتعجبني</h2>
+    <div class="cards">
+      <article class="card"><i>✨</i><h3>الراحة اللي في وجودك</h3></article>
+      <article class="card"><i>🌸</i><h3>شخصيتك</h3></article>
+      <article class="card"><i>💕</i><h3>روحك الجميلة</h3></article>
+      <article class="card"><i>😊</i><h3>ضحكتك</h3></article>
+      <article class="card"><i>😂</i><h3>خفة دمك</h3></article>
+      <article class="card"><i>💬</i><h3>طريقتك في الكلام</h3></article>
+      <article class="card"><i>🙈</i><h3>هَبَلك</h3></article>
+      <article class="card"><i>💗</i><h3>حلاوتك أكيد</h3></article>
+    </div>
+    <button id="reasonBtn" class="btn">سبب جديد ليكي 💌</button>
+    <p id="reason" class="reason" aria-live="polite"></p>
+  </section>
+
+  <section id="s3" class="reveal">
+    <h2>أيامنا</h2>
+    <div class="counter-card" aria-label="مدة ارتباطنا">
+      <p>عدّى من وقتنا الحلو...</p>
+      <div class="counter">
+        <div><b id="cMonths">0</b><span>شهر</span></div>
+        <div><b id="cDays">0</b><span>يوم</span></div>
+        <div><b id="cHours">0</b><span>ساعة</span></div>
+        <div><b id="cMins">0</b><span>دقيقة</span></div>
+        <div><b id="cSecs">0</b><span>ثانية</span></div>
+      </div>
+      <p class="next" id="nextAnni"></p>
+      <p class="counter-note">الوقت معاكي بيعدّي بسرعة، بس أثره بيفضل في القلب 🌷</p>
+    </div>
+  </section>
+
+  <section id="memories" class="reveal">
+    <h2>ذكرياتنا</h2>
+    <p class="text small">اضغطي على الصورة علشان تقلبيها ❤️</p>
+    <div class="polaroids">
+      <div class="flip" tabindex="0" data-photo="images/photo1.jpg">
+        <div class="in">
+          <div class="front">
+            <div class="ph">
+              <em class="ph-emoji" aria-hidden="true">📸</em>
+              <img class="ph-img" src="images/photo1.jpg" alt="ذكرى حلوة" draggable="false" decoding="async">
+            </div>
+            <span>ذكرى حلوة</span>
+          </div>
+          <div class="back"><p>لحظة صغيرة، بس فضلت في القلب.</p></div>
+        </div>
+      </div>
+
+      <div class="flip" tabindex="0" data-photo="images/photo2.jpg">
+        <div class="in">
+          <div class="front">
+            <div class="ph">
+              <em class="ph-emoji" aria-hidden="true">🌷</em>
+              <img class="ph-img" src="images/photo2.jpg" alt="يوم مش هنساه" draggable="false" decoding="async">
+            </div>
+            <span>يوم مش هنساه</span>
+          </div>
+          <div class="back"><p>الوقت بيعدّي سريع لما أكون معاكي.</p></div>
+        </div>
+      </div>
+
+      <div class="flip" tabindex="0" data-photo="images/photo3.jpg">
+        <div class="in">
+          <div class="front">
+            <div class="ph">
+              <em class="ph-emoji" aria-hidden="true">💞</em>
+              <img class="ph-img" src="images/photo3.jpg" alt="إحنا" draggable="false" decoding="async">
+            </div>
+            <span>إحنا</span>
+          </div>
+          <div class="back"><p>وإحنا بنبني حاجة جميلة خطوة بخطوة.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" class="reveal">
+    <h2>محطات في حكايتنا 🌷</h2>
+    <div class="timeline">
+      <article class="timeline-item">
+        <div class="timeline-dot">💗</div>
+        <div class="timeline-content">
+          <h3>أول بداية</h3>
+          <p>البدايه كانت 13/7/2026<br><br>
+          من أول رسالة وكلام عادي، مكنتش أعرف إن اللحظة دي هتكون بداية أجمل حاجة حصلت لي، وإنك هتفضلي قريبة لقلبي بالشكل ده</p>
+        </div>
+      </article>
+
+      <article class="timeline-item">
+        <div class="timeline-dot">✨</div>
+        <div class="timeline-content">
+          <h3>أول لحظة قرب</h3>
+          <p>أول لحظه حبيبتك فيها أكتر كانت لما بعتي فويس لما كنا متخاصمين وقعدنا فتره مش بنكلم فيها بعض ودي كانت أول مره طولنا فيها واحنا مش بنكلم بعض. الفويس كانت فيها: "انت مفكرني بالساهل كده اسيبك تمشي مني انت عبيط ولا اي". فعلاً ساعتها حسيت من نبرة صوتك إنك بتحبيني وعاوزاني، وإن شاء الله المشاعر تكون حقيقية.</p>
+        </div>
+      </article>
+
+      <article class="timeline-item">
+        <div class="timeline-dot">🌸</div>
+        <div class="timeline-content">
+          <h3>ذكرى تانية</h3>
+          <p>وحاجة تانية إنّي في كل مرة أبعد إنتي اللي بتجيلي، وبرضو لما مسحتي الأبلكيشن كبرتي في نظري.</p>
+        </div>
+      </article>
+
+      <article class="timeline-item">
+        <div class="timeline-dot">❤️</div>
+        <div class="timeline-content">
+          <h3>واللي جاي أحلى</h3>
+          <p>دي مجرد البداية، ولسه قدامنا أيام ومواقف وذكريات أجمل بكتير نعيشها ونبنيها سوا خطوة بخطوة، وإن شاء الله تفضلي معايا طول العمر.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="messages" class="reveal">
+    <h2>رسائل ليكي في أي وقت 💌</h2>
+    <p class="text small">اختاري الرسالة اللي محتاجاها دلوقتي.</p>
+    <div class="cards">
+      <button class="message-card" data-message="happy">😊 لما تكوني مبسوطة</button>
+      <button class="message-card" data-message="sad">🌧️ لما يكون يومك صعب</button>
+      <button class="message-card" data-message="tired">🌷 لما تكوني محتاجة راحة</button>
+      <button class="message-card" data-message="upset">🤐 لما تكوني زعلانة</button>
+      <button class="message-card" data-message="love">💗 رسالة حب</button>
+    </div>
+    <div id="messageDisplay" class="message-display" aria-live="polite"></div>
+  </section>
+
+  <section id="gift" class="reveal">
+    <h2>في حاجة مستخبية ليكي 🎁</h2>
+    <p class="text small">اضغطي على الهدية وشوفي إيه جواها.</p>
+    <button id="giftBtn" class="gift-box" aria-label="افتحي الهدية">🎁</button>
+    <div id="giftMessage" class="gift-message">
+      <h3>مفاجأة صغيرة ❤️</h3>
+      <p>أجمل حاجة في الحكاية دي إنها بتفكرني إن التفاصيل الصغيرة ممكن تعمل فرق كبير، ودي مجرد حاجة بسيطة حبيت أشاركها معاكي.</p>
+    </div>
+  </section>
+
+  <section id="star" class="reveal">
+    <h2>نجمة مخصوص ليكي ✨</h2>
+    <div class="star-scene">
+      <button id="starBtn" class="star-btn" aria-label="اضغطي على النجمة">✨</button>
+      <p>في نجمة هنا مستنية ضغطة منك.</p>
+    </div>
+    <div id="starMessage" class="star-message">أحلى حاجة في الحاجات الصغيرة دي إنك تعرفي إن في حد فاكر ومهتم من غير أي مناسبة ❤️</div>
+  </section>
+
+  <section id="wishes" class="reveal">
+    <h2>حاجات نفسي نعملها 🌸</h2>
+    <p class="text small">أمنيات صغيرة، واحدة واحدة.</p>
+    <div class="wish-list" id="wishList">
+      <label class="wish"><input type="checkbox"><span>أول نظرة وابتسامة لما نقف قدام بعض لأول مرة.</span></label>
+      <label class="wish"><input type="checkbox"><span>نتمشى سوا في مكان هادي ورايق ونتكلم براحتنا.</span></label>
+      <label class="wish"><input type="checkbox"><span>نسمع صوت بعض في الحقيقة مش من سماعة أو مكالمة.</span></label>
+      <label class="wish"><input type="checkbox"><span>نصور أول صورة لينا سوا تبقى ذكرى اليوم ده.</span></label>
+      <label class="wish"><input type="checkbox"><span>نعمل تحدي خفيف أو لعبة بسيطة تخلينا نضحك ونتنافس بهزار.</span></label>
+      <label class="wish"><input type="checkbox"><span>نحتفل بأي نجاح أو خطوة حلوة تحصل لحد فينا.</span></label>
+      <label class="wish"><input type="checkbox"><span>تبقي مراتي.</span></label>
+    </div>
+    <p id="wishProgress"></p>
+  </section>
+
+  <section id="s4" class="reveal">
+    <h2>مفاجأة صغيرة</h2>
+    <p class="text small">في كلام نفسي أقولهولك.. افتحي الظرف</p>
+    <div class="envelope" id="envelope" tabindex="0" role="button" aria-label="افتحي الظرف">
+      <div class="flap"></div>
+      <div class="paper">
+        <h3>إلى بسبوستي ❤️</h3>
+        <p>اقري الرسالة تحت ↓</p>
+      </div>
+      <div class="pocket"></div>
+    </div>
+    <div class="letter" id="letter">
+      <p>أنا مش عارف أوصفلك إحساسي وأنا بكلمك، بس الحقيقة إنك بقيتي أهدى وأجمل حاجة في يومي. وجودك في حياتي بيخلي أي حاجة صعبة أخف، وصوتك ورسايلك بيفرقوا معايا بشكل مش طبيعي. أنا بحبك جداً، حب حقيقي وصادق، حب بيخليني عايز دايماً أكون أحسن، وأفهمك أكتر، وأحافظ عليكي من غير ما أضغط عليكي أبداً. حتى في الأيام اللي بتكوني فيها ساكتة أو مش قادرة تحكي، وجودك بس كفاية بالنسبة لي، وأنا دايماً هنا جنبك ومستعد أسمعك في أي وقت تحسي إنك عايزة تفضفضي.</p>
+      <p>أكتر حاجة بحبها فيكي إنك دخلتي حياتي من غير ترتيب، وبقيتي جزء أساسي من تفاصيلي اليومية. بفتكر كلامك وببتسم، ومهما المسافات تطول أو اليوم يكون زحمة، إنتي دايماً في بالي وفي قلبي. بحبك جداً، وبحب كل تفصيلة فيكي، وبحب إننا بنبني حاجة جميلة خطوة بخطوة.</p>
+    </div>
+  </section>
+
+  <section id="s5" class="reveal">
+    <h2>كلمة في السر</h2>
+    <p class="text small">في حاجة مش عايز حد غيرك يسمعها..</p>
+    <button id="secretBtn" class="btn">اضغطي واعرفي السر 🤫</button>
+    <p id="secret" class="secret" aria-live="polite">تعالي هنا... أنا حابب أقولك إنك بتفرقي معايا بجد. يمكن مبعرفش أعمل حركات كتير، بس اللي بعمله معاكي طالع من قلبي عشان إنتي غالية عندي.</p>
+  </section>
+
+  <section id="s6" class="reveal end">
+    <h2>مسك الختام</h2>
+    <p class="text">بصي... ده آخر كلام في الحكاية دي، بس إحساسي بيكي مش بيخلص. أنا بحبك جداً من كل قلبي، وربنا يخليكي ليا ويديم وجودك في حياتي دايماً. يا رب يحفظك ويصونك، ويريح قلبك، ويبعد عنك أي حزن أو هم أو تعب، ويجعل أيامك كلها نور وسعادة وراحة بال، ويفتحلك أبواب الخير من كل مكان، ويكتبلك التوفيق في كل خطوة، ويجبر خاطرك جبراً يليق بقلبك، ويفرحك دايماً من غير ما تحسي بأي ضغط أو زعل. إنتي غالية عندي جداً... وربنا يخليكي ليا وما يحرمنيش منك أبداً.</p>
+    <button id="heartBtn" class="btn">ابعتيلي قلب 💌</button>
+    <p id="heartReply" class="heart-reply" aria-live="polite"></p>
+    <p class="big-sign">بحبك يا بسبوستي ❤️</p>
+    <footer>
+      <p>اتعملت بكل الحب ❤️</p>
+      <p>إلى بسبوستي الجميلة 🌷</p>
+    </footer>
+  </section>
+
+  <div class="player" id="player">
+    <button id="playBtn" aria-label="تشغيل أو إيقاف الأغنية">▶</button>
+    <div class="info">
+      <b>أغنيتنا 🎵</b>
+      <small id="playState" aria-live="polite">اضغطي للتشغيل</small>
+    </div>
+    <div class="bars" id="bars"><i></i><i></i><i></i><i></i></div>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
